@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Currículo profissional de Lucas Alves. Experiência em gestão de loja, atendimento e manutenção de tacógrafos.">
+  <meta name="theme-color" content="#101d35">
+  <title>Lucas Alves | Currículo Profissional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #101d35;
+      --navy-2: #172945;
+      --gold: #d7b56d;
+      --ink: #182338;
+      --muted: #667085;
+      --paper: #f4f6f9;
+      --white: #fff;
+      --line: #e5e9ef;
+      --green: #16845b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--paper); color: var(--ink);
+      font-family: "DM Sans", Arial, sans-serif; line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      background: rgba(16,29,53,.97); color: white; position: sticky; top: 0;
+      z-index: 10; border-bottom: 1px solid rgba(255,255,255,.1);
+      backdrop-filter: blur(12px);
+    }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font: 800 1.05rem Manrope, sans-serif; letter-spacing: .09em; }
+    .brand span { color: var(--gold); }
+    nav { display: flex; gap: 26px; align-items: center; font-size: .9rem; color: #dce4ef; }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      background: radial-gradient(circle at 80% 20%, #263e60 0, transparent 34%), linear-gradient(120deg, #101d35, #172945);
+      color: white; padding: 76px 0 84px; overflow: hidden;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 64px; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .16em; font-size: .75rem; font-weight: 700; }
+    h1,h2,h3 { font-family: Manrope, sans-serif; line-height: 1.2; }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.7rem); margin: 15px 0 18px; letter-spacing: -.045em; }
+    h1 span { color: var(--gold); }
+    .hero-copy { max-width: 630px; color: #d4deeb; font-size: 1.08rem; margin: 0 0 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      border-radius: 9px; padding: 13px 19px; font-weight: 700; font-size: .93rem;
+      transition: transform .2s, background .2s; border: 1px solid transparent;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: #17243a; }
+    .btn-outline { border-color: rgba(255,255,255,.35); color: white; }
+    .portrait-wrap { position: relative; justify-self: center; width: min(320px, 100%); }
+    .portrait-wrap:before { content:""; position:absolute; inset: 18px -16px -16px 18px; border: 2px solid var(--gold); border-radius: 22px; }
+    .portrait { display: block; position: relative; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 28%; border-radius: 18px; border: 5px solid rgba(255,255,255,.12); box-shadow: 0 24px 55px rgba(0,0,0,.3); }
+    main { padding: 66px 0 78px; }
+    section { scroll-margin-top: 95px; }
+    .section-head { margin-bottom: 28px; }
+    .section-kicker { color: #a47c34; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.45rem); margin: 7px 0 0; color: var(--navy); letter-spacing: -.035em; }
+    .intro { color: var(--muted); max-width: 760px; margin: 13px 0 0; }
+    .about-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 28px 30px; box-shadow: 0 8px 26px rgba(20,36,60,.04); }
+    .about-card p { margin: 0; color: #475467; font-size: 1.02rem; }
+    .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 18px; }
+    .stat { background: #fff; border: 1px solid var(--line); border-radius: 13px; padding: 18px; }
+    .stat strong { display: block; font: 800 1.15rem Manrope,sans-serif; color: var(--navy); }
+    .stat span { color: var(--muted); font-size: .86rem; }
+    .experience { margin-top: 66px; }
+    .timeline { display: grid; gap: 16px; }
+    .job { display: grid; grid-template-columns: 155px 1fr; gap: 24px; background: white; border: 1px solid var(--line); border-radius: 15px; padding: 24px; }
+    .job-date { color: #9a742f; font: 800 .92rem Manrope,sans-serif; padding-top: 3px; }
+    .job h3 { margin: 0 0 7px; font-size: 1.12rem; color: var(--navy); }
+    .job p { color: var(--muted); margin: 0; }
+    .job ul { color: #475467; margin: 12px 0 0; padding-left: 19px; }
+    .qualifications { margin-top: 66px; }
+    .qual-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; }
+    .qual { background: white; border: 1px solid var(--line); border-radius: 15px; padding: 23px; display: flex; gap: 16px; align-items: flex-start; }
+    .qual-icon { flex: 0 0 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: #f7f0e2; color: #98702c; font-size: 1.25rem; }
+    .qual h3 { margin: 0 0 5px; font-size: 1rem; color: var(--navy); }
+    .qual p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .contact { margin-top: 66px; }
+    .contact-panel { background: var(--navy); color: white; border-radius: 20px; padding: clamp(26px,5vw,48px); display: grid; grid-template-columns: 1fr 1fr; gap: 38px; }
+    .contact-panel h2 { color: white; }
+    .contact-panel .intro { color: #c4cfdd; }
+    .contact-links { display: grid; gap: 12px; margin-top: 25px; }
+    .contact-link { display: flex; align-items: center; gap: 12px; color: #eef3f9; overflow-wrap: anywhere; }
+    .contact-link b { color: var(--gold); min-width: 82px; font-size: .85rem; }
+    form { display: grid; gap: 12px; }
+    label { color: #dce4ef; font-size: .83rem; font-weight: 600; }
+    input, textarea { width: 100%; margin-top: 5px; border: 1px solid #43536b; background: #1a2b46; color: white; border-radius: 8px; padding: 12px 13px; font: inherit; outline: none; }
+    input:focus, textarea:focus { border-color: var(--gold); }
+    textarea { min-height: 105px; resize: vertical; }
+    form .btn { border: 0; cursor: pointer; width: 100%; }
+    .form-note { color: #aebdce; font-size: .76rem; margin: 0; }
+    footer { text-align: center; padding: 25px 15px; color: #778397; font-size: .83rem; }
+    @media (max-width: 760px) {
+      .nav { padding: 14px 0; align-items: flex-start; flex-direction: column; gap: 10px; }
+      nav { width: 100%; gap: 17px; overflow-x: auto; padding-bottom: 3px; white-space: nowrap; font-size: .82rem; }
+      .hero { padding: 55px 0 65px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 38px; }
+      .portrait-wrap { width: min(260px, 75%); }
+      .hero-copy { font-size: 1rem; }
+      .stats { grid-template-columns: 1fr; }
+      .job { grid-template-columns: 1fr; gap: 8px; }
+      .qual-grid, .contact-panel { grid-template-columns: 1fr; }
+      main { padding-top: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#inicio">LUCAS<span>.</span>ALVES</a>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Currículo profissional</div>
+        <h1>Lucas <span>Alves</span></h1>
+        <p class="hero-copy">Experiência em gestão de loja, atendimento ao cliente e manutenção de tacógrafos. Profissional em constante aprendizado, com interesse em novas oportunidades e desenvolvimento.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://wa.me/5567984289379" target="_blank" rel="noopener">Conversar pelo WhatsApp ↗</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/lucas-alves-3668a8456/" target="_blank" rel="noopener">Ver LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="assets/lucas-alves.jpg" alt="Foto de Lucas Alves">
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="sobre">
+      <div class="section-head">
+        <div class="section-kicker">Perfil</div>
+        <h2>Sobre mim</h2>
+        <p class="intro">Uma apresentação objetiva das minhas experiências e qualificações.</p>
+      </div>
+      <div class="about-card">
+        <p>Tenho experiência profissional na área de gestão de loja de locação de equipamentos para construção, além de atuação com manutenção de tacógrafos e atendimento ao cliente. Essas experiências contribuíram para desenvolver responsabilidade, organização, comunicação e capacidade de lidar com rotinas operacionais e pessoas. Atualmente, sou estudante de Informática e Tecnologia e busco ampliar meus conhecimentos e contribuir em novos desafios profissionais.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>Gestão</strong><span>Rotina e organização de loja</span></div>
+        <div class="stat"><strong>Área técnica</strong><span>Manutenção de tacógrafos</span></div>
+        <div class="stat"><strong>Atendimento</strong><span>Relacionamento com clientes</span></div>
+      </div>
+    </section>
+
+    <section class="experience" id="experiencia">
+      <div class="section-head">
+        <div class="section-kicker">Trajetória</div>
+        <h2>Experiência profissional</h2>
+        <p class="intro">Experiências em gestão, atendimento e serviços técnicos.</p>
+      </div>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-date">2017 — 2021</div>
+          <div>
+            <h3>Gerente de loja | Locação de equipamentos para construção</h3>
+            <p>Atuação na gestão de uma loja de locação de equipamentos de construção.</p>
+            <ul>
+              <li>Experiência com organização da rotina e atividades da loja.</li>
+              <li>Atuação em ambiente comercial e relacionamento com clientes.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-date">2024 — 2026</div>
+          <div>
+            <h3>Manutenção e atendimento | Tacógrafos</h3>
+            <p>Atuação na área de tacógrafos, com atividades de manutenção e atendimento.</p>
+            <ul>
+              <li>Experiência em rotina de manutenção de tacógrafos.</li>
+              <li>Atendimento e suporte aos clientes.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="qualifications" id="formacao">
+      <div class="section-head">
+        <div class="section-kicker">Formação</div>
+        <h2>Formação e qualificações</h2>
+      </div>
+      <div class="qual-grid">
+        <article class="qual">
+          <div class="qual-icon">▤</div>
+          <div><h3>Ensino médio completo</h3><p>Escolaridade concluída.</p></div>
+        </article>
+        <article class="qual">
+          <div class="qual-icon">✦</div>
+          <div><h3>Certificação para oficina de tacógrafos</h3><p>Certificado para atuação em oficina de tacógrafos.</p></div>
+        </article>
+        <article class="qual">
+          <div class="qual-icon">⌘</div>
+          <div><h3>Estudante de Informática e Tecnologia</h3><p>Em formação e desenvolvimento de conhecimentos na área.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="contact-panel">
+        <div>
+          <div class="section-kicker">Contato</div>
+          <h2>Vamos conversar?</h2>
+          <p class="intro">Estou disponível para conversar sobre oportunidades profissionais.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:stormbloodvs@gmail.com"><b>E-mail</b> stormbloodvs@gmail.com</a>
+            <a class="contact-link" href="https://wa.me/5567984289379" target="_blank" rel="noopener"><b>WhatsApp</b> (67) 98428-9379</a>
+            <a class="contact-link" href="https://www.linkedin.com/in/lucas-alves-3668a8456/" target="_blank" rel="noopener"><b>LinkedIn</b> Perfil profissional ↗</a>
+          </div>
+        </div>
+        <div>
+          <form action="https://formsubmit.co/stormbloodvs@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Novo contato pelo currículo de Lucas Alves">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <label>Seu nome<input type="text" name="nome" placeholder="Como podemos chamar você?" required></label>
+            <label>Seu e-mail<input type="email" name="email" placeholder="voce@empresa.com" required></label>
+            <label>Mensagem<textarea name="mensagem" placeholder="Escreva sua mensagem..." required></textarea></label>
+            <button class="btn btn-gold" type="submit">Enviar mensagem ↗</button>
+            <p class="form-note">O formulário utiliza o serviço FormSubmit. No primeiro envio, pode ser necessário confirmar o endereço de recebimento por e-mail.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Lucas Alves · Currículo profissional</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
